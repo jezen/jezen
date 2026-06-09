@@ -12,5 +12,5 @@ The rest, in no particular order:
 - Split between London and Warsaw
 - I [write](https://jezenthomas.com/posts) about software, craftsmanship, and running calm companies
 - Vim, not Emacs
-- Ducati rider
+- [Ducati rider](https://www.instagram.com/p/DQkZTCzCArz/?img_index=1)
 - Owned by a very small dog
